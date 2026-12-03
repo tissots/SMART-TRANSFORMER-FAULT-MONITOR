@@ -1,0 +1,1430 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5")
+	(paper "A4")
+	(title_block
+		(title "SMART TRANSFORMER MONITOR")
+		(date "2026-08-04")
+		(rev "1.0")
+		(company "tissots")
+		(comment 1 "prototype")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 167.64 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bbe1ce4-382c-4058-bc80-5c1d448afd48")
+	)
+	(junction
+		(at 166.37 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d8ee988-ef38-49a2-bd04-b5ce1e8d1ce2")
+	)
+	(wire
+		(pts
+			(xy 87.63 100.076) (xy 87.63 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03ce39a2-d2d1-4ea5-8e7b-77c2035ade27")
+	)
+	(wire
+		(pts
+			(xy 163.83 104.14) (xy 163.83 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aaedd3e-573d-48d3-85c4-a22e6cbe8edc")
+	)
+	(wire
+		(pts
+			(xy 166.37 63.5) (xy 166.37 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "103573af-5c28-4e2c-a6a7-f3498cf29e18")
+	)
+	(wire
+		(pts
+			(xy 57.15 100.076) (xy 57.15 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16a357e3-1dce-4c4d-a8d4-fcd5c5a5cab7")
+	)
+	(wire
+		(pts
+			(xy 72.39 100.076) (xy 72.39 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194e077d-34e5-4517-ac88-b30032e49455")
+	)
+	(wire
+		(pts
+			(xy 129.54 100.076) (xy 129.54 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1985fd15-71d8-42a5-aee6-8a0d4a25a6ec")
+	)
+	(wire
+		(pts
+			(xy 97.79 100.076) (xy 97.79 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1da6f417-a394-4b84-9d27-31ccb555a672")
+	)
+	(wire
+		(pts
+			(xy 158.75 102.87) (xy 167.64 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29bcdc5e-6abc-491b-b688-180a7d8c997d")
+	)
+	(wire
+		(pts
+			(xy 102.87 100.076) (xy 102.87 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4e0a3c-390f-4cf5-b826-240165a8a997")
+	)
+	(wire
+		(pts
+			(xy 165.1 44.45) (xy 173.99 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c88a49d-f49d-41c2-b189-e0c92a2e9f9b")
+	)
+	(wire
+		(pts
+			(xy 46.99 100.076) (xy 46.99 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d3d60ce-3450-4fb2-84e5-e5e042b5b299")
+	)
+	(wire
+		(pts
+			(xy 140.97 100.076) (xy 140.97 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d753ee9-8b48-450b-ac95-dcf5ba2d1cad")
+	)
+	(wire
+		(pts
+			(xy 166.37 63.5) (xy 173.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4141732f-302f-4e7d-add9-cd2a014d54f3")
+	)
+	(wire
+		(pts
+			(xy 165.1 57.15) (xy 173.99 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55512e0d-517a-4ee1-a85a-519952abfac7")
+	)
+	(wire
+		(pts
+			(xy 78.74 100.076) (xy 78.74 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61da0ea9-dea8-4226-8a7b-1f5ddb56e9cf")
+	)
+	(wire
+		(pts
+			(xy 152.4 100.076) (xy 152.4 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7450ac15-6ac3-4b10-8273-defb825fa1cd")
+	)
+	(wire
+		(pts
+			(xy 123.19 100.076) (xy 123.19 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "790d4c20-c960-4015-8e32-16faaf357ea7")
+	)
+	(wire
+		(pts
+			(xy 92.71 100.076) (xy 92.71 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f336fc1-ccd9-440a-ab12-a9c85a094f44")
+	)
+	(wire
+		(pts
+			(xy 165.1 63.5) (xy 166.37 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86ed8af3-17b1-4210-a951-e2b9079e78fc")
+	)
+	(wire
+		(pts
+			(xy 83.82 100.076) (xy 83.82 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88e9918e-28ba-4e0f-8bd1-ac856bcfa872")
+	)
+	(wire
+		(pts
+			(xy 147.32 100.076) (xy 147.32 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89132726-0ec0-43d9-8c00-93cb4d9322db")
+	)
+	(wire
+		(pts
+			(xy 114.3 100.076) (xy 114.3 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b5464d3-0177-43fd-a3ce-3f1593b51b4b")
+	)
+	(wire
+		(pts
+			(xy 163.83 104.14) (xy 166.37 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e69db81-af85-4a2d-8197-459e490c1b13")
+	)
+	(wire
+		(pts
+			(xy 158.75 102.87) (xy 158.75 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a179863d-e4ed-41bd-bbc0-b6bb11cde29d")
+	)
+	(wire
+		(pts
+			(xy 167.64 52.07) (xy 173.99 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4197325-0341-414f-920b-5b7579f94e5d")
+	)
+	(wire
+		(pts
+			(xy 167.64 102.87) (xy 167.64 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaa13ca2-641b-4616-ba12-cbcb3edaf430")
+	)
+	(wire
+		(pts
+			(xy 109.22 100.076) (xy 109.22 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab049f90-7ae3-420d-88b8-18dd78382c1d")
+	)
+	(wire
+		(pts
+			(xy 41.91 100.076) (xy 41.91 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d523238b-5606-4bc0-a070-f6f9cf0956cb")
+	)
+	(wire
+		(pts
+			(xy 165.1 52.07) (xy 167.64 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e252e6-c904-4e3b-aa06-060645013655")
+	)
+	(wire
+		(pts
+			(xy 165.1 38.1) (xy 173.99 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2efb4b3-33ab-40b4-9714-73bb2e31f12d")
+	)
+	(wire
+		(pts
+			(xy 135.89 100.076) (xy 135.89 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed754c47-9dd5-4baf-9df7-24f726603a06")
+	)
+	(wire
+		(pts
+			(xy 52.07 100.076) (xy 52.07 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3d1c324-0aa7-49e3-9b67-2bda8a2dcbf0")
+	)
+	(wire
+		(pts
+			(xy 119.38 100.076) (xy 119.38 104.648)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f483a593-6867-4b66-bedf-c2ab5a17c43a")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 237.49 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6bb17996-4194-47a5-9cad-c377f9465601")
+		(property "Reference" "H2"
+			(at 240.03 154.9399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 240.03 157.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad_Via"
+			(at 237.49 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 237.49 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 237.49 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HIEGHT" ""
+			(at 237.49 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 247.65 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "966fd4d2-121d-474a-99bb-22454b19bfee")
+		(property "Reference" "H3"
+			(at 250.19 154.9399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 250.19 157.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad_Via"
+			(at 247.65 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 247.65 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 247.65 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HIEGHT" ""
+			(at 247.65 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 227.33 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf3f1c4a-7f6f-4594-81bf-a984fcf25e74")
+		(property "Reference" "H1"
+			(at 229.87 154.9399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 229.87 157.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad_Via"
+			(at 227.33 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 227.33 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 227.33 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HIEGHT" ""
+			(at 227.33 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 256.54 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ecb4320f-e514-4b66-8380-f146723135cd")
+		(property "Reference" "H4"
+			(at 259.08 154.9399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 259.08 157.4799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4mm_Pad_Via"
+			(at 256.54 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 256.54 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 256.54 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HIEGHT" ""
+			(at 256.54 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 172.593 106.045)
+		(size 40.005 54.483)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4ebb83b2-25c0-4b58-aa2c-47b28ee3e965")
+		(property "Sheetname" "power supply"
+			(at 172.593 105.3334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power supp,y.kicad_sch"
+			(at 172.593 161.1126 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 24.638)
+		(size 35.052 74.168)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ad312583-77ef-4813-b270-337c30cd7157")
+		(property "Sheetname" "volatage and current sensors"
+			(at 173.99 23.9264 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "voltage and current sensors.kicad_sch"
+			(at 173.99 99.3906 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADS CS" bidirectional
+			(at 173.99 38.1 180)
+			(uuid "cf605d46-1d08-4e03-adf4-5858506f0758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADS DRDY" bidirectional
+			(at 173.99 44.45 180)
+			(uuid "0e669241-7412-4e7e-92d2-e0e868dd45c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI CLK" bidirectional
+			(at 173.99 52.07 180)
+			(uuid "13d078c8-7354-4789-a06f-629a19d9f35d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI MISO" bidirectional
+			(at 173.99 57.15 180)
+			(uuid "c1622606-20d3-42ea-bddf-c118c1c65c15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI MOSI" bidirectional
+			(at 173.99 63.5 180)
+			(uuid "5dc4c404-157a-48df-82c5-f97b94cb42d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.748 104.648)
+		(size 150.622 88.138)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ae7cd827-f339-453d-a86e-b9d9199aedf3")
+		(property "Sheetname" "sensors"
+			(at 15.0364 192.786 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 166.9546 192.786 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUTTON SCREEN" bidirectional
+			(at 152.4 104.648 90)
+			(uuid "13f500ac-02c2-4d09-a3a6-638458aba0cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DS18B20" bidirectional
+			(at 147.32 104.648 90)
+			(uuid "f01abec6-ae11-4c3d-8b1a-e63f419ad891")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C BCLK" bidirectional
+			(at 140.97 104.648 90)
+			(uuid "96c80d2b-9ca0-479c-983a-e3f9d6f29543")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C LCLK" bidirectional
+			(at 129.54 104.648 90)
+			(uuid "97d826c7-da07-4f26-8650-4e0caec0f232")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C SCL" bidirectional
+			(at 123.19 104.648 90)
+			(uuid "e99b61c2-cc25-4679-a6e6-eab3057a103a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C SDA" bidirectional
+			(at 119.38 104.648 90)
+			(uuid "3b92d4ad-4d56-455e-a517-ff8627411c1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S DOUT" bidirectional
+			(at 135.89 104.648 90)
+			(uuid "5fa70361-f47e-412e-baa7-15331b1d7a48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INT1_INS" bidirectional
+			(at 114.3 104.648 90)
+			(uuid "92f47675-8050-4a61-a5c9-52cbf0c717c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LADDER BUTTON" bidirectional
+			(at 109.22 104.648 90)
+			(uuid "3058f49e-5d99-407a-9da6-9a0be4a8da61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MAX SD" bidirectional
+			(at 102.87 104.648 90)
+			(uuid "f3c05c03-460e-4aca-a7ef-58da96d472d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM CTS" bidirectional
+			(at 97.79 104.648 90)
+			(uuid "721e23b0-142c-4ab8-8b45-fb855820b734")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM PWRK" bidirectional
+			(at 92.71 104.648 90)
+			(uuid "464a6c64-36d8-4f4e-8754-ea02ede4beff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM RST" bidirectional
+			(at 87.63 104.648 90)
+			(uuid "66f63ca2-2dd9-4159-8894-008cfcaa5805")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM RTS" bidirectional
+			(at 83.82 104.648 90)
+			(uuid "1436ae4e-65d9-49c3-9d8a-e7dcb3ed41cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM RX" bidirectional
+			(at 78.74 104.648 90)
+			(uuid "f5c273a6-b432-48a7-8823-e7535588fe2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SIM TX" bidirectional
+			(at 72.39 104.648 90)
+			(uuid "fd7661b6-aff5-46a7-9d74-7fb543f55101")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI CLK" bidirectional
+			(at 158.75 104.648 90)
+			(uuid "84114408-f1b8-40a4-ac2f-59ceb40d666d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI MOSI" bidirectional
+			(at 163.83 104.648 90)
+			(uuid "83537c8c-af64-4d17-803d-f013424df444")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST7789 BL" bidirectional
+			(at 57.15 104.648 90)
+			(uuid "dd582c64-9904-4896-95d2-377eedb6488d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST7789 CS" bidirectional
+			(at 52.07 104.648 90)
+			(uuid "908acd02-49a7-46fb-b2c2-4c3979cdc9a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST7789 DC" bidirectional
+			(at 46.99 104.648 90)
+			(uuid "d4dfdc3d-48e7-4d18-b6c3-78565e7a9316")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST7789 RST" bidirectional
+			(at 41.91 104.648 90)
+			(uuid "675f8057-1a90-4f7a-b5bb-c4a05c2a7e15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 23.876)
+		(size 149.86 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f057b263-1ca7-4809-bbb9-a099f3ea5e22")
+		(property "Sheetname" "esp32 controller"
+			(at 15.24 23.1644 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32 controller.kicad_sch"
+			(at 12.446 95.758 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADS CS" bidirectional
+			(at 165.1 38.1 0)
+			(uuid "a9c6f61f-e5c0-4131-87ba-1f2741c14782")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADS DRDY" bidirectional
+			(at 165.1 44.45 0)
+			(uuid "d250bd4b-9eb4-472f-82d7-72ff60bd2ccd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUTTON SCREEN" bidirectional
+			(at 152.4 100.076 270)
+			(uuid "3c813ce5-436a-4f52-ba7e-110b078d9768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DS18B20" bidirectional
+			(at 147.32 100.076 270)
+			(uuid "85bae964-6d2a-45ab-ac16-856e63202d98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C BCLK" bidirectional
+			(at 140.97 100.076 270)
+			(uuid "d83d2232-9f6f-4659-a0f2-45c542d4f68d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C DOUT" bidirectional
+			(at 135.89 100.076 270)
+			(uuid "be733b28-865e-4107-a812-bab5d8d28ff8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C LCLK" bidirectional
+			(at 129.54 100.076 270)
+			(uuid "39e40e80-6dff-4101-8d46-6104cda53a54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C SCL" bidirectional
+			(at 123.19 100.076 270)
+			(uuid "771323a3-826e-4e24-8049-dcf371644244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C SDA" bidirectional
+			(at 119.38 100.076 270)
+			(uuid "3084400d-5b56-45e6-ba3f-dcad9387f1bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT1_INS" bidirectional
+			(at 114.3 100.076 270)
+			(uuid "4baf6374-6ae7-434c-a853-ed78d669a5c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LADDER BUTTON" bidirectional
+			(at 109.22 100.076 270)
+			(uuid "c5553da0-fe06-4caf-8012-c27709de141d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MAX SD" bidirectional
+			(at 102.87 100.076 270)
+			(uuid "e07c7e2e-ef97-4170-b79b-a877ea22d3b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM CTS" bidirectional
+			(at 97.79 100.076 270)
+			(uuid "0668724b-6a2d-4316-af4e-7e06e99cdf23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM PWRK" bidirectional
+			(at 92.71 100.076 270)
+			(uuid "256db1b8-7998-416e-a9c0-910cc7dfbf07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM RST" bidirectional
+			(at 87.63 100.076 270)
+			(uuid "53cb3671-ba51-4465-afdf-6a1bfd36a4ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM RTS" bidirectional
+			(at 83.82 100.076 270)
+			(uuid "668235f3-0107-4f4e-b866-87323618749a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM RX" bidirectional
+			(at 78.74 100.076 270)
+			(uuid "fb5d40a7-e690-4e89-b987-8d4b6272076d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIM TX" bidirectional
+			(at 72.39 100.076 270)
+			(uuid "620d4ef2-ed4d-495e-a578-a3fe95891281")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI CLK" bidirectional
+			(at 165.1 52.07 0)
+			(uuid "7fa2414d-50cc-4adb-a5ac-8772e7d30851")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI MISO" bidirectional
+			(at 165.1 57.15 0)
+			(uuid "fa0ab261-045e-4c79-b88d-6988bdba726f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI MOSI" bidirectional
+			(at 165.1 63.5 0)
+			(uuid "a04e53cc-d87e-4f09-94a0-5ae4bdd91aa7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST7789 BL" bidirectional
+			(at 57.15 100.076 270)
+			(uuid "cd5da2b3-756d-4801-bdfe-dd857c26327a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST7789 CS" bidirectional
+			(at 52.07 100.076 270)
+			(uuid "f5ce0436-c85c-4c0b-8643-cb4f42f2dbff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST7789 DC" bidirectional
+			(at 46.99 100.076 270)
+			(uuid "8a1ad3ae-2186-4861-9a77-b231465a9526")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST7789 RST" bidirectional
+			(at 41.91 100.076 270)
+			(uuid "0ec26af3-bc3b-4788-92db-84c926de9d25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SMART TRANSFORMER FAULT MONITOR"
+				(path "/ee9e5eb0-55de-4ef8-82a1-9db2dd5498d5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
